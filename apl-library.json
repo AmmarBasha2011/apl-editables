@@ -1,0 +1,20 @@
+{
+  "name": "editables",
+  "package": "editables",
+  "version": "1.0.0",
+  "title": "مكتبة editables للغة APL",
+  "description": "مكتبة editables للغة APL. كلمات عربية للغة APL تلف حزمة editables.",
+  "entry": "editables_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "editables"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "editables"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-editables"
+}
